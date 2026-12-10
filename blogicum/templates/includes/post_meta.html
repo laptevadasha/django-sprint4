@@ -1,0 +1,8 @@
+<ul>
+  <li>Место: {{ post.location.name|default:"Планета Земля" }}</li>
+  <li>Дата: {{ post.pub_date|date:"d E Y" }}</li>
+  <li>
+    Категория:
+    <a href="{% url 'blog:category_posts' post.category.slug %}">{{ post.category.title }}</a>
+  </li>
+</ul>
